@@ -1,9 +1,9 @@
 # AuraCare Marketing Insights – Project Overview
 
 
-## The goal of this project is to evaluate the performance of Row Health’s marketing campaigns and surface recommendations for allocating marketing budgets across different campaign categories in the future.
+## The goal of this project is to evaluate the performance of AuraCare’s marketing campaigns and surface recommendations for allocating marketing budgets across different campaign categories in the future.
 
-Founded in 2016, Row Health is a medical insurance company serving thousands of customers across the United States. In 2019, the company introduced several marketing campaign categories focused on topics such as wellness, plan affordability, and preventative care. Customers can choose from four insurance plans — Bronze, Silver, Gold, and Platinum — each offering different premium levels and claim coverage rates.
+Founded in 2016, AuraCare is a medical insurance company serving thousands of customers across the United States. In 2019, the company introduced several marketing campaign categories focused on topics such as wellness, plan affordability, and preventative care. Customers can choose from four insurance plans — Bronze, Silver, Gold, and Platinum — each offering different premium levels and claim coverage rates.
 
 With the addition of a new data team and the need to plan its marketing budget for the upcoming year, Row Health aims to gain a deeper understanding of how its marketing campaigns influence customer signups and subsequent insurance claims. By analyzing campaign performance alongside customer and claims data, the company hopes to identify which campaign categories deliver the greatest value and inform more effective budget allocation decisions.
 
