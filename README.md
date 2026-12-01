@@ -17,7 +17,7 @@ The marketing strategy focuses on two primary objectives:
 ## Dataset Structure
 The dataset consisted of three tables, including information about campaigns, signups and user demographics, as well as claims filed by customers and related claim information.
 
-<img width="1624" height="1108" alt="image" src="https://github.com/user-attachments/assets/4d582e04-0c99-4938-95e2-e571c36e73e5" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/4d582e04-0c99-4938-95e2-e571c36e73e5" />
 
 
 
