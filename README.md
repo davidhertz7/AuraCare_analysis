@@ -63,3 +63,10 @@ The dataset consisted of three tables, including information about campaigns, si
 * **COVID Campaigns**: Investigate the cause of abnormally high cost per signup for COVID-based campaigns, which had 2 signups that costed over $1K, compared to an average signup cost of $3.7. Consider removing these campaigns altogether.
   
 * **#HealthyLiving & Summer Wellness Tips**: Decrease investment in these campaign categories, which has two of the highest spend but mediocre signup rates compared to Health for All campaigns.
+
+
+## Dashboard
+
+
+## Presentation Sample
+
