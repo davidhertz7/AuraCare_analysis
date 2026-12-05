@@ -1,3 +1,4 @@
+<img width="960" height="540" alt="AuraCare - Marketing Insights pptx (1)" src="https://github.com/user-attachments/assets/7431d3bc-7de8-41d8-98f9-4c7fba2aa850" />
 # AuraCare Marketing Insights – Project Overview
 
 
@@ -74,4 +75,8 @@ The dataset consisted of three tables, including information about campaigns, si
 
 ## Presentation Sample
 <img width="960" height="540" alt="AuraCare - Marketing Insights pptx" src="https://github.com/user-attachments/assets/8ba6ae85-cb94-4870-ad4a-1c750ef91b6d" />
+
+
+<img width="960" height="540" alt="AuraCare - Marketing Insights pptx (1)" src="https://github.com/user-attachments/assets/2fb2e966-2316-452d-a123-86adbbcd9d91" />
+
 
