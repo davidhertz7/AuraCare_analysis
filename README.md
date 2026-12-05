@@ -1,4 +1,3 @@
-<img width="960" height="540" alt="AuraCare - Marketing Insights pptx (1)" src="https://github.com/user-attachments/assets/7431d3bc-7de8-41d8-98f9-4c7fba2aa850" />
 # AuraCare Marketing Insights – Project Overview
 
 
