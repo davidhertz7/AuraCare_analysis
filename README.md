@@ -73,4 +73,5 @@ The dataset consisted of three tables, including information about campaigns, si
 
 
 ## Presentation Sample
+<img width="960" height="540" alt="AuraCare - Marketing Insights pptx" src="https://github.com/user-attachments/assets/8ba6ae85-cb94-4870-ad4a-1c750ef91b6d" />
 
