@@ -73,6 +73,8 @@ The dataset consisted of three tables, including information about campaigns, si
 
 
 ## Presentation Sample
+The presentation created for the marketing team walks through the insights and recommendations above and can be found here. Some extracts are presented below for easy viewing.
+
 <img width="860"  alt="AuraCare - Marketing Insights pptx" src="https://github.com/user-attachments/assets/8ba6ae85-cb94-4870-ad4a-1c750ef91b6d" />
 
 
