@@ -80,3 +80,7 @@ The dataset consisted of three tables, including information about campaigns, si
 <img width="960" height="540" alt="AuraCare - Marketing Insights pptx (1)" src="https://github.com/user-attachments/assets/2fb2e966-2316-452d-a123-86adbbcd9d91" />
 
 
+<img width="960" height="540" alt="AuraCare - Marketing Insights pptx (2)" src="https://github.com/user-attachments/assets/49729f71-04cd-4a17-9b8a-fb38837e0fbb" />
+
+
+
